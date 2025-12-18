@@ -1,0 +1,26 @@
+name: 혼자 해보는 작업공간
+
+on:
+  push:
+    branches: [ main ]
+
+env:
+  I_AM_HAPPY: hehehaha
+  I_AM_SAD: inginging
+
+jobs:
+  My-Echo-Test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: just do your job
+        run: echo "dududaladu"
+
+      - name: echo env
+        run: |
+          echo "I am happy ${{env.I_AM_HAPPY}}"
+          echo "I am sad ${{env.I_AM_SAD}}"
+
+      - name: It is a secret! SHHHHH
+        run: echo "${{secrets.MY_SECRET}} Do not tell my secret."
+        
