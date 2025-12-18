@@ -15,7 +15,7 @@ services:
       - my_bridge_network
 
   app1:
-    image: hisieun/devops_step2
+    image: hisi/devops_step2
     networks:
       - my_bridge_network
 
